@@ -1,0 +1,18 @@
+# Videos (todos superan los 100 MB)
+*.mp4
+
+# Presentaciones PPTX pesadas (>90 MB)
+Teoria/6_1 SQL parte 1.pptx
+Teoria/Teoria/4_2 Normalizacion.pptx
+Teoria/Teoria/8 _2 transacciones segunda parte.pptx
+Teoria/Teoria/5_1 A R.pptx
+
+# Archivos de sistema (Mac)
+.DS_Store
+
+# Script temporal de revisión
+revisar_repo.sh
+
+# Datos personales
+certificado_DBD_10_11_26.jpeg
+generar_comprobante.pdf
